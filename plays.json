@@ -1,0 +1,20 @@
+{
+  "plays": [
+    {
+      "id": "p1",
+      "title": "Гамлет",
+      "durationMinutes": 180,
+      "isPremiere": false,
+      "nextPerformance": "2024-05-20, 19:00:00 PM",
+      "genres": ["Трагедия", "Драма"]
+    },
+    {
+      "id": "p2",
+      "title": "Щелкунчик",
+      "durationMinutes": 120,
+      "isPremiere": true,
+      "nextPerformance": "2024-12-25, 18:00:00 PM",
+      "genres": ["Балет", "Сказка"]
+    }
+  ]
+}

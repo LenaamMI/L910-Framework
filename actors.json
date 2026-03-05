@@ -1,0 +1,12 @@
+{
+  "actors": [
+    {
+      "id": "a1",
+      "fullName": "Александр Петров",
+      "experienceYears": 10,
+      "isInStaff": true,
+      "birthDate": "1989-01-25",
+      "awards": ["Золотая маска", "Народный артист"]
+    }
+  ]
+}
